@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Face-Recognition-Attendance-Management-System
 Attendance Management System based on Face Recognition using Python  and OpenCv 
 
@@ -31,3 +32,7 @@ Attendance Management System based on Face Recognition using Python  and OpenCv
 
 
 
+=======
+# Face-Recognition-based-Attendance-System
+Face Recognition based Attendance System by using Python and OpenCV
+>>>>>>> 78ef7c626f25c1be0dd90e0cbd4bd60d90d1b44d
